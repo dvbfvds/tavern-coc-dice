@@ -1,0 +1,11 @@
+{
+  "display_name": "COC 调查员骰盅（六版 / 七版）",
+  "loading_order": 116,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "1842a-droid",
+  "version": "1.5.1",
+  "homePage": "https://github.com/dvbfvds/tavern-coc-dice",
+  "auto_update": true
+}

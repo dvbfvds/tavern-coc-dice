@@ -1,17 +1,17 @@
 
-# COC 调查员骰盅
+# COC 调查员骰子
 
-[打开在线骰盅](https://dvbfvds.github.io/tavern-coc-dice/)
+[打开在线骰子](https://dvbfvds.github.io/tavern-coc-dice/)
 
 网页支持投骰、技能与属性检定、对抗、战斗轮、理智检定和车卡。调查员保存在当前浏览器，可通过「设置 → 本地角色备份」在网页和酒馆插件之间转移。导入 JSON 会追加角色，同名角色会加上编号。世界书、MVU 和聊天楼层功能在酒馆插件里使用。
 
-在 TauriTavern 或 SillyTavern 顶部选择「扩展 → 安装扩展」，粘贴下方仓库链接，分支留空。安装后刷新，点输入框左侧魔棒菜单里的「跑团骰盅」，或点悬浮球打开。已安装的扩展可以在扩展管理里更新。
+在 TauriTavern 或 SillyTavern 顶部选择「扩展 → 安装扩展」，粘贴下方仓库链接，分支留空。安装后刷新，点输入框左侧魔棒菜单里的「跑团骰子」，或点悬浮球打开。已安装的扩展可以在扩展管理里更新。
 
 https://github.com/dvbfvds/tavern-coc-dice
 
 ## 投骰
 
-自由投骰、属性检定、技能检定可设为一次投 1–20 次。批量结果按次分开，可复制或追加到聊天输入框末尾。骰盅还支持对抗、战斗轮、理智检定、AI 楼层导入和 MVU 角色同步。
+自由投骰、属性检定、技能检定可设为一次投 1–20 次。批量结果按次分开，可复制或追加到聊天输入框末尾。骰子还支持对抗、战斗轮、理智检定、AI 楼层导入和 MVU 角色同步。
 
 在「设置 → 规则版本」切换六版或七版，设置保存在当前浏览器。切换后可继续使用原来的角色档案。
 
@@ -54,6 +54,6 @@ https://github.com/dvbfvds/tavern-coc-dice
 ## 兼容信息
 
 - 默认读取当前聊天楼层的 `stat_data.角色`。角色卡的 MVU 校验结构需允许对应角色名。
-- 脚本库版可下载 [骰盅 JSON](https://raw.githubusercontent.com/dvbfvds/tavern-coc-dice/main/install/coc6-dice.json)。从脚本库迁移到扩展时可以停用同名脚本，角色使用同一套本机存储键。
+- 脚本库版可下载 [骰子 JSON](https://raw.githubusercontent.com/dvbfvds/tavern-coc-dice/main/install/coc6-dice.json)。从脚本库迁移到扩展时可以停用同名脚本，角色使用同一套本机存储键。
 
 来源：[tavern-coc6-toolkit](https://github.com/1842a-droid/tavern-coc6-toolkit)。

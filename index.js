@@ -89,7 +89,7 @@ function activate() {
         mountDice(runtime.api);
     } catch (error) {
         stop();
-        console.error('[调查员骰盅] 扩展启动失败。', error);
+        console.error('[调查员骰子] 扩展启动失败。', error);
     }
 }
 

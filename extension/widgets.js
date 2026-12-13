@@ -766,7 +766,7 @@ export function mountDice(runtime, { mount = null } = {}) {
         if (!loreSettings.auto || !currentBook()) return;
         targetWin.clearTimeout(loreJob);
         loreJob = targetWin.setTimeout(() => {
-            writeLore(effectiveCharacters(), { create: false }).catch(error => console.warn('调查员骰盅：同步世界书失败。', error));
+            writeLore(effectiveCharacters(), { create: false }).catch(error => console.warn('调查员骰子：同步世界书失败。', error));
         }, 900);
     }
 
@@ -1952,20 +1952,20 @@ button.edition-card {
     const ballEl = targetDoc.createElement('button');
     ballEl.type = 'button';
     ballEl.className = 'float-ball';
-    ballEl.title = '点击打开骰盅，按住拖动';
-    ballEl.setAttribute('aria-label', '显隐调查员骰盅');
+    ballEl.title = '点击打开骰子，按住拖动';
+    ballEl.setAttribute('aria-label', '显隐调查员骰子');
     ballEl.innerHTML = diceIcon;
     if (!standalone) shadow.appendChild(ballEl);
 
     const panelEl = targetDoc.createElement('section');
     panelEl.className = 'panel hidden';
     panelEl.classList.toggle('dark', themeIsDark(state.currentTheme));
-    panelEl.setAttribute('aria-label', '调查员骰盅');
+    panelEl.setAttribute('aria-label', '调查员骰子');
     panelEl.innerHTML = `
         <header class="panel-header" id="drag-header"${standalone ? '' : ' title="可拖动面板"'}>
             <div class="panel-title">
                 <span class="title-mark">${diceIcon}</span>
-                <div class="title-name">调查员骰盅 <span class="rules-edition" id="rules-edition-label">COC${state.edition}</span></div>
+                <div class="title-name">调查员骰子 <span class="rules-edition" id="rules-edition-label">COC${state.edition}</span></div>
             </div>
             <div class="panel-tools">
                 ${standalone
@@ -1975,7 +1975,7 @@ button.edition-card {
             </div>
         </header>
         <p id="panel-sync-status" class="panel-sync-status" aria-live="polite" hidden></p>
-        <nav class="nav-tabs" aria-label="骰盅功能">
+        <nav class="nav-tabs" aria-label="骰子功能">
             ${[['roll', '投骰'], ['opposed', '对抗'], ['combat', '战斗轮'], ['san', '理智'], ['chars', '角色'], ['settings', '设置']]
                 .map(([tab, label]) => `<button type="button" class="nav-tab" data-tab="${tab}">${label}</button>`).join('')}
         </nav>
@@ -2140,7 +2140,7 @@ button.edition-card {
             if (key === 'coc_dice_characters') scheduleLoreSync();
             return true;
         } catch (error) {
-            console.warn('调查员骰盅：无法保存本地数据。', error);
+            console.warn('调查员骰子：无法保存本地数据。', error);
             return false;
         }
     }
@@ -3106,7 +3106,7 @@ button.edition-card {
             </details>`).join('')}
             ${standalone ? '' : `<section class="section-card">
                 <h3 class="section-label">悬浮球与位置</h3>
-                <p class="hint">拖动悬浮球或面板标题栏即可移动，位置会自动记住。输入框左侧魔棒菜单里的「跑团骰盅」也能打开面板。</p>
+                <p class="hint">拖动悬浮球或面板标题栏即可移动，位置会自动记住。输入框左侧魔棒菜单里的「跑团骰子」也能打开面板。</p>
                 <label class="ball-size-row"><span>悬浮球大小</span>
                     <input type="range" id="ball-size" min="32" max="80" step="2" value="${state.ballSize}">
                     <output id="ball-size-value" class="number">${state.ballSize}px</output>
@@ -3525,7 +3525,7 @@ button.edition-card {
         try {
             snapshot = readMvuSnapshot();
         } catch (error) {
-            console.warn('调查员骰盅：读取 MVU 变量失败。', error);
+            console.warn('调查员骰子：读取 MVU 变量失败。', error);
         }
         const signature = snapshot ? JSON.stringify([snapshot.floor, snapshot.roles, snapshot.data.stat_data.跑团状态]) : null;
         const changed = signature !== mvuState.signature;
@@ -3690,7 +3690,7 @@ button.edition-card {
             listen(runtime.Mvu.events?.BEFORE_MESSAGE_UPDATE);
             refreshMvu();
         };
-        whenReady().catch(error => console.warn('调查员骰盅：MVU 初始化失败。', error));
+        whenReady().catch(error => console.warn('调查员骰子：MVU 初始化失败。', error));
     }
 
     function sanValue(char) {
@@ -3886,8 +3886,8 @@ button.edition-card {
         item.className = 'list-group-item flex-container flexGap5 interactable';
         item.tabIndex = 0;
         item.setAttribute('role', 'button');
-        item.title = '打开或收起调查员骰盅';
-        item.innerHTML = '<div class="fa-solid fa-dice-d20 extensionsMenuExtensionButton"></div><span>跑团骰盅</span>';
+        item.title = '打开或收起调查员骰子';
+        item.innerHTML = '<div class="fa-solid fa-dice-d20 extensionsMenuExtensionButton"></div><span>跑团骰子</span>';
         item.setAttribute('aria-expanded', String(!panelEl.classList.contains('hidden')));
         item.addEventListener('click', togglePanel, { signal: listeners.signal });
 
@@ -3896,7 +3896,7 @@ button.edition-card {
         launcher.type = 'button';
         launcher.className = 'menu_button interactable';
         launcher.textContent = '跑团';
-        launcher.title = '打开或收起调查员骰盅';
+        launcher.title = '打开或收起调查员骰子';
         launcher.style.cssText = 'width:auto;min-height:28px;padding:3px 10px;white-space:nowrap;font:inherit;';
         launcher.addEventListener('click', togglePanel, { signal: listeners.signal });
         const fallbackRow = targetDoc.createElement('div');
